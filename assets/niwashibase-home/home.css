@@ -1,0 +1,48 @@
+:root {
+  color-scheme: light dark;
+  font: 100%/1.55 system-ui, sans-serif;
+  background: light-dark(#f0f4f9, #111720);
+  color: light-dark(#162033, #edf3ff);
+}
+
+body { margin: 0; }
+
+main {
+  width: min(64rem, calc(100% - 3rem));
+  margin: clamp(3rem, 12vh, 8rem) auto;
+}
+
+.brand {
+  margin: 0;
+  color: light-dark(#355982, #a4caff);
+  font-weight: 650;
+}
+
+h1 {
+  margin: 0 0 2rem;
+  font-size: clamp(3rem, 10vw, 6rem);
+  line-height: 1.05;
+  letter-spacing: -.06em;
+}
+
+.apps {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr));
+  gap: 1rem;
+}
+
+article {
+  padding: 1.5rem;
+  border: 1px solid light-dark(#d7e1ec, #38475a);
+  border-radius: 1.25rem;
+  background: light-dark(#fff, #1c2634);
+}
+
+article img {
+  display: block;
+  border-radius: .9rem;
+}
+
+h2 { margin: .8rem 0 .3rem; }
+article p { margin: 0; }
+a { color: light-dark(#205d9c, #a4caff); }
